@@ -9,7 +9,7 @@ import gspread
 from google.oauth2.service_account import Credentials
 
 # --- 1. CONFIGURATION ---
-SHEET_ID = "1Gl1p5-S1rTe5VgeU_TpqApFPtdRyFNrWM1bSAWoDnhU"
+SHEET_ID = "1ck0bnINN6jdXE4I58YDpBMOf4P3IGj-WS1guIiTkMqQ"
 # The old list endpoint (mfr.moh.gov.et/api/Facility/GetFacilities) is broken
 # server-side. The public register exposes a working, unauthenticated proxy.
 LIST_API_URL = "https://mfrpublic.moh.gov.et/api/mfr/facility/GetFacilities"
